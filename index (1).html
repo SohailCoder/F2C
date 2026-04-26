@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Farmer2Consumer — Fresh from the Field</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav class="nav" id="navbar">
+    <div class="nav__logo">
+      <span class="logo-leaf">🌿</span>
+      <span class="logo-text">Farmer<em>2</em>Consumer</span>
+    </div>
+    <ul class="nav__links">
+      <li><a href="#hero">Home</a></li>
+      <li><a href="#how-it-works">How It Works</a></li>
+      <li><a href="#products">Shop</a></li>
+      <li><a href="#farmers">Farmers</a></li>
+      <li><a href="#testimonials">Stories</a></li>
+    </ul>
+    <div class="nav__actions">
+      <button class="btn btn--ghost" id="cartBtn">🛒 Cart <span class="cart-count" id="cartCount">0</span></button>
+      <button class="btn btn--primary">Sign Up</button>
+    </div>
+    <button class="nav__hamburger" id="hamburger" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <!-- MOBILE MENU -->
+  <div class="mobile-menu" id="mobileMenu">
+    <ul>
+      <li><a href="#hero" class="mobile-link">Home</a></li>
+      <li><a href="#how-it-works" class="mobile-link">How It Works</a></li>
+      <li><a href="#products" class="mobile-link">Shop</a></li>
+      <li><a href="#farmers" class="mobile-link">Farmers</a></li>
+      <li><a href="#testimonials" class="mobile-link">Stories</a></li>
+    </ul>
+  </div>
+
+  <!-- HERO -->
+  <section class="hero" id="hero">
+    <div class="hero__bg-shapes">
+      <div class="shape shape--1"></div>
+      <div class="shape shape--2"></div>
+      <div class="shape shape--3"></div>
+    </div>
+    <div class="hero__content">
+      <div class="hero__tag">🌱 Farm Fresh. Zero Middleman.</div>
+      <h1 class="hero__title">
+        From <em>Soil</em> to<br />Your <em>Table</em>
+      </h1>
+      <p class="hero__subtitle">
+        Connect directly with local farmers. Get the freshest produce harvested today,
+        delivered tomorrow — while farmers earn what they truly deserve.
+      </p>
+      <div class="hero__cta">
+        <button class="btn btn--primary btn--lg" onclick="scrollToSection('products')">Shop Fresh Produce</button>
+        <button class="btn btn--outline btn--lg" onclick="scrollToSection('how-it-works')">How It Works</button>
+      </div>
+      <div class="hero__stats">
+        <div class="stat">
+          <strong>2,400+</strong>
+          <span>Local Farmers</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat">
+          <strong>48hrs</strong>
+          <span>Farm to Door</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat">
+          <strong>30%</strong>
+          <span>More for Farmers</span>
+        </div>
+      </div>
+    </div>
+    <div class="hero__image">
+      <div class="hero__img-frame">
+        <div class="img-placeholder hero-img-main">
+          <div class="fruit-grid">
+            <span>🍅</span><span>🥕</span><span>🌽</span>
+            <span>🥬</span><span>🍓</span><span>🫑</span>
+            <span>🍆</span><span>🥦</span><span>🧅</span>
+          </div>
+        </div>
+        <div class="hero__badge hero__badge--1">
+          <span>✓</span> No Chemicals
+        </div>
+        <div class="hero__badge hero__badge--2">
+          <span>🚜</span> Direct from Farm
+        </div>
+      </div>
+    </div>
+    <div class="scroll-hint">
+      <div class="scroll-dot"></div>
+      <span>Scroll to explore</span>
+    </div>
+  </section>
+
+  <!-- HOW IT WORKS -->
+  <section class="how-it-works" id="how-it-works">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">The Process</span>
+        <h2 class="section-title">Simple. <em>Transparent.</em> Fresh.</h2>
+        <p class="section-sub">Three steps between the farm and your family.</p>
+      </div>
+      <div class="steps">
+        <div class="step" data-animate>
+          <div class="step__number">01</div>
+          <div class="step__icon">🌾</div>
+          <h3>Farmers List</h3>
+          <p>Local farmers list their fresh harvest — what's available, the quantity, and fair prices they set themselves.</p>
+        </div>
+        <div class="step-arrow">→</div>
+        <div class="step" data-animate>
+          <div class="step__number">02</div>
+          <div class="step__icon">🛍️</div>
+          <h3>You Choose</h3>
+          <p>Browse by location, crop type, or farmer. Place your order and pay securely. No hidden fees.</p>
+        </div>
+        <div class="step-arrow">→</div>
+        <div class="step" data-animate>
+          <div class="step__number">03</div>
+          <div class="step__icon">🚐</div>
+          <h3>Fresh Delivery</h3>
+          <p>Harvested within 24 hours of your order. Delivered to your doorstep in insulated eco-boxes.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PRODUCTS -->
+  <section class="products" id="products">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Today's Harvest</span>
+        <h2 class="section-title">What's <em>Fresh</em> Today</h2>
+        <p class="section-sub">Harvested this morning. On your table tomorrow.</p>
+      </div>
+      <!-- Filter Tabs -->
+      <div class="filter-tabs" id="filterTabs">
+        <button class="filter-btn active" data-filter="all">All</button>
+        <button class="filter-btn" data-filter="vegetables">Vegetables</button>
+        <button class="filter-btn" data-filter="fruits">Fruits</button>
+        <button class="filter-btn" data-filter="grains">Grains & Pulses</button>
+        <button class="filter-btn" data-filter="dairy">Dairy</button>
+      </div>
+      <!-- Products Grid -->
+      <div class="products-grid" id="productsGrid">
+        <!-- Populated by JS -->
+      </div>
+    </div>
+  </section>
+
+  <!-- FARMERS SPOTLIGHT -->
+  <section class="farmers" id="farmers">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">The Growers</span>
+        <h2 class="section-title">Meet Your <em>Farmers</em></h2>
+        <p class="section-sub">Real people, real land, real food.</p>
+      </div>
+      <div class="farmers-grid" id="farmersGrid">
+        <!-- Populated by JS -->
+      </div>
+    </div>
+  </section>
+
+  <!-- TESTIMONIALS -->
+  <section class="testimonials" id="testimonials">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Stories</span>
+        <h2 class="section-title">What People <em>Say</em></h2>
+      </div>
+      <div class="testimonials-slider">
+        <div class="testimonials-track" id="testimonialsTrack">
+          <!-- Populated by JS -->
+        </div>
+        <div class="testimonials-controls">
+          <button class="slider-btn" id="prevBtn">←</button>
+          <div class="slider-dots" id="sliderDots"></div>
+          <button class="slider-btn" id="nextBtn">→</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA BANNER -->
+  <section class="cta-banner">
+    <div class="cta-banner__inner">
+      <div class="cta-banner__text">
+        <h2>Are You a Farmer?</h2>
+        <p>Join 2,400+ farmers already earning 30% more by selling directly to consumers.</p>
+      </div>
+      <div class="cta-banner__actions">
+        <button class="btn btn--white btn--lg">Register as Farmer</button>
+        <button class="btn btn--outline-white btn--lg">Learn More</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="footer__inner">
+      <div class="footer__brand">
+        <div class="footer__logo">🌿 Farmer<em>2</em>Consumer</div>
+        <p>Bridging the gap between the field and your family since 2021.</p>
+        <div class="footer__social">
+          <a href="#">🐦</a>
+          <a href="#">📘</a>
+          <a href="#">📸</a>
+          <a href="#">▶️</a>
+        </div>
+      </div>
+      <div class="footer__links">
+        <div class="footer__col">
+          <h4>Consumers</h4>
+          <ul>
+            <li><a href="#">Browse Produce</a></li>
+            <li><a href="#">How to Order</a></li>
+            <li><a href="#">Delivery Info</a></li>
+            <li><a href="#">Seasonal Guide</a></li>
+          </ul>
+        </div>
+        <div class="footer__col">
+          <h4>Farmers</h4>
+          <ul>
+            <li><a href="#">Join Platform</a></li>
+            <li><a href="#">Pricing Model</a></li>
+            <li><a href="#">Farmer Stories</a></li>
+            <li><a href="#">Support Centre</a></li>
+          </ul>
+        </div>
+        <div class="footer__col">
+          <h4>Company</h4>
+          <ul>
+            <li><a href="#">About Us</a></li>
+            <li><a href="#">Our Mission</a></li>
+            <li><a href="#">Blog</a></li>
+            <li><a href="#">Contact</a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+    <div class="footer__bottom">
+      <p>© 2026 Farmer2Consumer. All rights reserved.</p>
+      <div class="footer__legal">
+        <a href="#">Privacy Policy</a>
+        <a href="#">Terms of Service</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- CART SIDEBAR -->
+  <div class="cart-overlay" id="cartOverlay"></div>
+  <aside class="cart-sidebar" id="cartSidebar">
+    <div class="cart-sidebar__header">
+      <h3>Your Cart 🛒</h3>
+      <button class="cart-close" id="cartClose">✕</button>
+    </div>
+    <div class="cart-sidebar__items" id="cartItems">
+      <div class="cart-empty" id="cartEmpty">
+        <span>🌾</span>
+        <p>Your cart is empty.<br />Add some fresh produce!</p>
+      </div>
+    </div>
+    <div class="cart-sidebar__footer" id="cartFooter" style="display:none">
+      <div class="cart-total">
+        <span>Total</span>
+        <strong id="cartTotal">₹0</strong>
+      </div>
+      <button class="btn btn--primary btn--full">Proceed to Checkout</button>
+    </div>
+  </aside>
+
+  <!-- TOAST -->
+  <div class="toast" id="toast"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
